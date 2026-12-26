@@ -1,0 +1,175 @@
+
+/* CYBER SURAKSHA - WEBSITE DESIGN */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f8fc;
+    color: #17324d;
+    line-height: 1.6;
+}
+
+/* Navigation Bar */
+.navbar {
+    background-color: #082b4c;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Welcome Section */
+.hero {
+    text-align: center;
+    padding: 90px 20px;
+    background-color: #e3f1ff;
+}
+
+.tagline {
+    color: #087e8b;
+    font-weight: bold;
+}
+
+.hero h1 {
+    color: #0756a5;
+    font-size: 42px;
+    margin: 15px 0;
+}
+
+.hero h2 {
+    margin-bottom: 15px;
+}
+
+.description {
+    max-width: 600px;
+    margin: 0 auto 25px;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 12px 22px;
+    margin: 8px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.primary-btn {
+    background-color: #0756a5;
+    color: white;
+}
+
+.secondary-btn {
+    background-color: white;
+    color: #0756a5;
+    border: 1px solid #0756a5;
+}
+
+/* Information Sections */
+.info-section {
+    text-align: center;
+    padding: 55px 20px;
+    margin: 20px auto;
+    max-width: 900px;
+}
+
+.info-section h2 {
+    color: #0756a5;
+    margin-bottom: 12px;
+}
+
+/* Footer */
+footer {
+    background-color: #082b4c;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+/* CYBER SURAKSHA - QUIZ DESIGN */
+
+#quiz {
+    background-color: white;
+    border-radius: 12px;
+    padding: 40px 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+#quiz-question {
+    font-size: 19px;
+    font-weight: bold;
+    margin: 25px 0;
+}
+
+#quiz-options {
+    max-width: 600px;
+    margin: 20px auto;
+    text-align: left;
+}
+
+#quiz-options label {
+    display: block;
+    background-color: #f1f6fc;
+    padding: 14px;
+    margin: 12px 0;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#quiz-options label:hover {
+    background-color: #e3f1ff;
+}
+
+#quiz-options input {
+    margin-right: 10px;
+}
+
+#quiz-result {
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+
+/* CYBER SURAKSHA - QUIZ PROGRESS BAR */
+
+#quiz-progress-container {
+    width: 100%;
+    max-width: 600px;
+    height: 12px;
+    background-color: #e3eaf2;
+    border-radius: 20px;
+    margin: 20px auto;
+    overflow: hidden;
+}
+
+#quiz-progress {
+    width: 0%;
+    height: 100%;
+    background-color: #087e8b;
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}

@@ -173,3 +173,71 @@ footer {
     border-radius: 20px;
     transition: width 0.4s ease;
 }
+
+/* CYBER SURAKSHA - LEARNING HUB CARDS */
+
+.learning-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+    max-width: 1000px;
+    margin: 35px auto;
+}
+
+.learning-card {
+    display: block;
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #dce7f2;
+    text-align: left;
+    text-decoration: none;
+    color: #17324d;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.learning-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.learning-card h3 {
+    color: #0756a5;
+    margin-bottom: 12px;
+}
+
+.learning-card p {
+    margin-bottom: 18px;
+}
+
+.learning-card span {
+    color: #087e8b;
+    font-weight: bold;
+}
+
+/* Mobile layout */
+@media (max-width: 768px) {
+    .learning-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* LEARNING PROGRESS TRACKER */
+
+#learning-progress-container {
+    max-width: 600px;
+    height: 14px;
+    margin: 20px auto;
+    background-color: #e3eaf2;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#learning-progress-bar {
+    width: 0%;
+    height: 100%;
+    background-color: #087e8b;
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}

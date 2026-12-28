@@ -10,9 +10,243 @@
 
     <link rel="stylesheet" href="../css/style.css">
     <link rel="stylesheet" href="../css/responsive.css">
+
+    <style>
+        :root {
+            --privacy-blue: #278BCB;
+            --privacy-dark: #15577E;
+            --privacy-aqua: #49C9C5;
+            --privacy-light: #E3F7FA;
+            --privacy-bg: #F3FBFD;
+            --privacy-white: #FFFFFF;
+            --privacy-text: #29485B;
+        }
+
+        body.privacy-page {
+            background: linear-gradient(135deg, #F4FCFF, #E8F8FA);
+            color: var(--privacy-text);
+        }
+
+        .privacy-page .navbar {
+            background: rgba(255,255,255,0.96);
+            border-bottom: 2px solid #D4EEF4;
+        }
+
+        .privacy-page .logo,
+        .privacy-page .nav-links a {
+            color: var(--privacy-dark);
+        }
+
+        .privacy-page .logo {
+            font-weight: 800;
+        }
+
+        .privacy-page .hero {
+            background: linear-gradient(135deg, #B9E9FF, #8BDCE5, #D7F7F4);
+            border-radius: 0 0 35px 35px;
+            padding: 65px 20px;
+            text-align: center;
+        }
+
+        .privacy-page .tagline {
+            color: #15577E;
+            font-weight: 800;
+            letter-spacing: 2px;
+        }
+
+        .privacy-page .hero h1 {
+            color: #15577E;
+            font-size: clamp(2rem, 5vw, 3.2rem);
+        }
+
+        .privacy-page .hero h2 {
+            color: #087E91;
+        }
+
+        .privacy-illustration {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 22px;
+            flex-wrap: wrap;
+            margin: 30px auto 10px;
+        }
+
+        .privacy-illustration span {
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            width: 90px;
+            height: 90px;
+            background: rgba(255,255,255,0.85);
+            border-radius: 25px;
+            font-size: 42px;
+            box-shadow: 0 8px 20px rgba(21,87,126,0.12);
+        }
+
+        .privacy-page .info-section {
+            max-width: 1000px;
+            margin: 25px auto;
+            padding: 30px;
+            background: rgba(255,255,255,0.94);
+            border: 1px solid #D6EDF1;
+            border-left: 6px solid var(--privacy-aqua);
+            border-radius: 20px;
+            box-shadow: 0 8px 24px rgba(21,87,126,0.07);
+        }
+
+        .privacy-page .info-section h2 {
+            color: var(--privacy-dark);
+            margin-bottom: 16px;
+        }
+
+        .privacy-page .info-section h3 {
+            color: #087E91;
+        }
+
+        .privacy-page .info-section li {
+            margin: 10px 0;
+            line-height: 1.7;
+        }
+
+        .privacy-icon {
+            font-size: 30px;
+            margin-right: 8px;
+        }
+
+        .privacy-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 16px;
+            margin-top: 20px;
+        }
+
+        .privacy-card {
+            background: #EFFAFC;
+            border: 1px solid #D0EBF0;
+            border-radius: 16px;
+            padding: 20px;
+        }
+
+        .privacy-card .card-icon {
+            display: block;
+            font-size: 35px;
+            margin-bottom: 10px;
+        }
+
+        .privacy-card h3 {
+            margin-bottom: 8px;
+        }
+
+        .privacy-tip {
+            background: #E7F9F5;
+            border: 1px solid #B7E9DC;
+            border-radius: 14px;
+            padding: 18px;
+            margin-top: 18px;
+        }
+
+        .privacy-warning {
+            background: #FFF5E7;
+            border-left: 5px solid #E5A23B;
+            border-radius: 12px;
+            padding: 18px;
+            margin-top: 18px;
+        }
+
+        .privacy-page #privacy-options {
+            display: grid;
+            gap: 12px;
+            margin: 20px 0;
+        }
+
+        .privacy-page #privacy-options label {
+            display: block;
+            background: #EFFAFC;
+            border: 1px solid #D0EBF0;
+            border-radius: 12px;
+            padding: 15px;
+            cursor: pointer;
+            line-height: 1.6;
+            transition: 0.2s ease;
+        }
+
+        .privacy-page #privacy-options label:hover {
+            background: #DDF5F7;
+            border-color: var(--privacy-aqua);
+        }
+
+        .privacy-page #privacy-options input {
+            margin-right: 10px;
+            accent-color: var(--privacy-blue);
+        }
+
+        .privacy-page .btn {
+            display: inline-block;
+            margin: 8px 8px 8px 0;
+            border-radius: 30px;
+            padding: 12px 22px;
+            text-decoration: none;
+            font-weight: 700;
+        }
+
+        .privacy-page .primary-btn {
+            background: var(--privacy-blue);
+            color: white;
+            border: none;
+        }
+
+        .privacy-page .secondary-btn {
+            background: #DDF5F7;
+            color: var(--privacy-dark);
+            border: 1px solid #9DDCDE;
+        }
+
+        .privacy-page .btn:hover {
+            transform: translateY(-2px);
+            filter: brightness(0.97);
+        }
+
+        .privacy-page #privacy-result {
+            font-weight: 700;
+            margin-top: 15px;
+        }
+
+        .privacy-completion {
+            text-align: center;
+            background: linear-gradient(135deg, #DDF5FA, #D8F8F0);
+            border: 2px solid #9BDDE0;
+        }
+
+        .privacy-completion .completion-icon {
+            font-size: 55px;
+            margin-bottom: 12px;
+        }
+
+        .privacy-page footer {
+            background: #15577E;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 45px;
+        }
+
+        @media (max-width: 600px) {
+            .privacy-page .info-section {
+                margin: 16px 12px;
+                padding: 21px;
+            }
+
+            .privacy-illustration span {
+                width: 72px;
+                height: 72px;
+                font-size: 34px;
+            }
+        }
+    </style>
 </head>
 
-<body>
+<body class="privacy-page">
 
     <header>
         <nav class="navbar">
@@ -21,16 +255,19 @@
             <ul class="nav-links">
                 <li><a href="../index.html">Home</a></li>
                 <li><a href="learn.html">Learning Hub</a></li>
+                <li><a href="games.html">Games Zone</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
 
+        <!-- HERO SECTION -->
         <section class="hero">
+
             <p class="tagline">CYBER LEARNING HUB — MODULE 06</p>
 
-            <h1>Digital Privacy</h1>
+            <h1>🌐 Digital Privacy</h1>
 
             <h2>Your Data. Your Privacy. Your Control.</h2>
 
@@ -38,10 +275,19 @@
                 Understand how your personal information
                 is collected, shared and protected online.
             </p>
+
+            <div class="privacy-illustration">
+                <span>🔐</span>
+                <span>🌐</span>
+                <span>🛡️</span>
+            </div>
+
         </section>
 
+        <!-- SECTION 1 -->
         <section class="info-section">
-            <h2>1. What Is Digital Privacy?</h2>
+
+            <h2><span class="privacy-icon">🔒</span>1. What Is Digital Privacy?</h2>
 
             <p>
                 Digital privacy means having appropriate
@@ -53,59 +299,118 @@
                 It helps protect your identity, personal
                 information and online activities.
             </p>
+
+            <div class="privacy-tip">
+                💡 <strong>Remember:</strong>
+                Privacy is not about hiding everything.
+                It is about understanding and controlling
+                what information you share.
+            </div>
+
         </section>
 
+        <!-- SECTION 2 -->
         <section class="info-section">
-            <h2>2. What Is Personal Data?</h2>
+
+            <h2><span class="privacy-icon">🪪</span>2. What Is Personal Data?</h2>
 
             <p>
                 Personal data is information that identifies
                 or can be linked to an individual.
             </p>
 
-            <ul>
-                <li>Name and contact information.</li>
-                <li>Email address and phone number.</li>
-                <li>Location information.</li>
-                <li>Photographs and personal documents.</li>
-                <li>Account and device information.</li>
-                <li>Financial and identity information.</li>
-            </ul>
+            <div class="privacy-grid">
 
-            <p>
-                Share personal information only when necessary
-                and with trusted services.
-            </p>
+                <div class="privacy-card">
+                    <span class="card-icon">👤</span>
+                    <h3>Identity Information</h3>
+                    <p>Name and other identifying details.</p>
+                </div>
+
+                <div class="privacy-card">
+                    <span class="card-icon">📧</span>
+                    <h3>Contact Information</h3>
+                    <p>Email address and phone number.</p>
+                </div>
+
+                <div class="privacy-card">
+                    <span class="card-icon">📍</span>
+                    <h3>Location Information</h3>
+                    <p>Location history and approximate location data.</p>
+                </div>
+
+                <div class="privacy-card">
+                    <span class="card-icon">📸</span>
+                    <h3>Personal Media</h3>
+                    <p>Photographs, videos and personal documents.</p>
+                </div>
+
+                <div class="privacy-card">
+                    <span class="card-icon">💻</span>
+                    <h3>Device Information</h3>
+                    <p>Device identifiers and certain usage information.</p>
+                </div>
+
+                <div class="privacy-card">
+                    <span class="card-icon">💳</span>
+                    <h3>Financial Information</h3>
+                    <p>Financial and payment-related information.</p>
+                </div>
+
+            </div>
+
+            <div class="privacy-warning">
+                ⚠️ Never share passwords, OTPs, financial credentials
+                or identity documents unnecessarily.
+            </div>
+
         </section>
 
+        <!-- SECTION 3 -->
         <section class="info-section">
-            <h2>3. What Is a Digital Footprint?</h2>
+
+            <h2><span class="privacy-icon">👣</span>3. What Is a Digital Footprint?</h2>
 
             <p>
                 A digital footprint is the trail of information
                 you leave behind when using the internet.
             </p>
 
-            <p>There are two common categories:</p>
+            <div class="privacy-grid">
 
-            <ul>
-                <li>
-                    <strong>Active footprint:</strong>
-                    Information you intentionally share,
-                    such as posts, comments and uploads.
-                </li>
+                <div class="privacy-card">
+                    <span class="card-icon">✍️</span>
+                    <h3>Active Footprint</h3>
+                    <p>
+                        Information you intentionally share,
+                        such as posts, comments, reviews and uploads.
+                    </p>
+                </div>
 
-                <li>
-                    <strong>Passive footprint:</strong>
-                    Information collected through online
-                    activities, such as certain browsing
-                    and usage data.
-                </li>
-            </ul>
+                <div class="privacy-card">
+                    <span class="card-icon">👀</span>
+                    <h3>Passive Footprint</h3>
+                    <p>
+                        Information collected through online
+                        activities, such as certain browsing
+                        and usage data.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="privacy-tip">
+                💡 <strong>Think Before Posting:</strong>
+                Online content may be copied or shared even
+                after you delete the original post.
+            </div>
+
         </section>
 
+        <!-- SECTION 4 -->
         <section class="info-section">
-            <h2>4. Cookies and Online Tracking</h2>
+
+            <h2><span class="privacy-icon">🍪</span>4. Cookies and Online Tracking</h2>
 
             <p>
                 Cookies are small pieces of data stored by
@@ -121,29 +426,82 @@
                 <li>Support advertising and analytics.</li>
             </ul>
 
-            <p>
-                Review cookie choices and browser privacy
+            <div class="privacy-grid">
+
+                <div class="privacy-card">
+                    <span class="card-icon">⚙️</span>
+                    <h3>Essential Cookies</h3>
+                    <p>Support basic website functions and sessions.</p>
+                </div>
+
+                <div class="privacy-card">
+                    <span class="card-icon">📊</span>
+                    <h3>Analytics Cookies</h3>
+                    <p>Help websites understand how visitors use them.</p>
+                </div>
+
+                <div class="privacy-card">
+                    <span class="card-icon">📢</span>
+                    <h3>Advertising Cookies</h3>
+                    <p>May support personalised advertising and tracking.</p>
+                </div>
+
+            </div>
+
+            <div class="privacy-tip">
+                💡 Review cookie choices and browser privacy
                 settings when visiting websites.
-            </p>
+            </div>
+
         </section>
 
+        <!-- SECTION 5 -->
         <section class="info-section">
-            <h2>5. How to Protect Your Digital Privacy</h2>
+
+            <h2><span class="privacy-icon">🛡️</span>5. How to Protect Your Digital Privacy</h2>
+
+            <div class="privacy-grid">
+
+                <div class="privacy-card">
+                    <span class="card-icon">🔑</span>
+                    <h3>Strong Passwords</h3>
+                    <p>Use strong, unique passwords for different accounts.</p>
+                </div>
+
+                <div class="privacy-card">
+                    <span class="card-icon">🔐</span>
+                    <h3>Multi-Factor Authentication</h3>
+                    <p>Add an extra verification step to important accounts.</p>
+                </div>
+
+                <div class="privacy-card">
+                    <span class="card-icon">📲</span>
+                    <h3>App Permissions</h3>
+                    <p>Review access to your camera, microphone and files.</p>
+                </div>
+
+                <div class="privacy-card">
+                    <span class="card-icon">📍</span>
+                    <h3>Location Privacy</h3>
+                    <p>Share location only when it is necessary.</p>
+                </div>
+
+            </div>
 
             <ul>
                 <li>Share only necessary personal information.</li>
                 <li>Review privacy settings on online accounts.</li>
-                <li>Use strong, unique passwords.</li>
-                <li>Enable multi-factor authentication.</li>
-                <li>Check application permissions.</li>
-                <li>Be careful when sharing your location.</li>
                 <li>Keep devices and applications updated.</li>
                 <li>Log out from shared devices.</li>
+                <li>Review account access and connected applications.</li>
             </ul>
+
         </section>
 
+        <!-- SECTION 6 -->
         <section class="info-section">
-            <h2>6. Data Privacy and Consent</h2>
+
+            <h2><span class="privacy-icon">🤝</span>6. Data Privacy and Consent</h2>
 
             <p>
                 Consent means giving informed permission
@@ -157,10 +515,19 @@
                 <li>Review available privacy and consent controls.</li>
                 <li>Avoid sharing unnecessary personal information.</li>
             </ul>
+
+            <div class="privacy-warning">
+                ⚠️ A permission request does not automatically
+                mean an application needs that information.
+                Consider its purpose before granting access.
+            </div>
+
         </section>
 
+        <!-- SECTION 7 -->
         <section class="info-section">
-            <h2>7. Responsible Digital Behaviour</h2>
+
+            <h2><span class="privacy-icon">💙</span>7. Responsible Digital Behaviour</h2>
 
             <ul>
                 <li>Respect other people's privacy.</li>
@@ -169,12 +536,19 @@
                 <li>Think before posting permanent or sensitive content.</li>
                 <li>Report misuse of personal information through appropriate channels.</li>
             </ul>
+
+            <div class="privacy-tip">
+                🌟 <strong>Digital Citizenship:</strong>
+                Protect your own privacy and respect the privacy
+                of everyone else online.
+            </div>
+
         </section>
 
-        <!-- Interactive Quiz -->
+        <!-- SECTION 8: QUIZ -->
         <section class="info-section">
 
-            <h2>8. Test Your Knowledge</h2>
+            <h2><span class="privacy-icon">🧠</span>8. Test Your Knowledge</h2>
 
             <p>
                 A mobile application asks for access to your
@@ -215,7 +589,10 @@
 
         </section>
 
-        <section class="info-section">
+        <!-- COMPLETION -->
+        <section class="info-section privacy-completion">
+
+            <div class="completion-icon">🏆</div>
 
             <h2>Congratulations!</h2>
 
@@ -224,12 +601,22 @@
                 Cyber Suraksha Learning Hub.
             </p>
 
-            <a href="learn.html" class="btn primary-btn">
-                Return to Learning Hub
-            </a>
+            <p>
+                You have explored six important areas of
+                cybersecurity awareness. Keep practising
+                safe and responsible digital habits!
+            </p>
 
             <a href="devices.html" class="btn secondary-btn">
-                Previous Lesson
+                ← Previous: Device Security
+            </a>
+
+            <a href="learn.html" class="btn primary-btn">
+                🏠 Return to Learning Hub
+            </a>
+
+            <a href="../index.html" class="btn secondary-btn">
+                Explore Homepage
             </a>
 
         </section>
@@ -239,6 +626,7 @@
     <footer>
         <p>© 2026 Cyber Suraksha</p>
         <p>Independent educational initiative. Not a government agency.</p>
+        <p>Awareness. Protection. Empowerment.</p>
     </footer>
 
     <script src="../js/progress.js"></script>

@@ -10,6 +10,214 @@
 
     <link rel="stylesheet" href="../css/style.css">
     <link rel="stylesheet" href="../css/responsive.css">
+
+    <style>
+        :root {
+            --module-primary: #128C78;
+            --module-dark: #075B50;
+            --module-soft: #DDF5EC;
+            --module-accent: #A8E6D1;
+            --module-bg: #F3FBF7;
+            --module-card: #FFFFFF;
+        }
+
+        body {
+            background: var(--module-bg);
+        }
+
+        .navbar {
+            background: white;
+        }
+
+        .hero {
+            max-width: 1150px;
+            margin: 25px auto;
+            padding: 55px 25px;
+            border-radius: 24px;
+            text-align: center;
+            background: linear-gradient(135deg, #DDF5EC, #B8E8D8);
+        }
+
+        .hero .tagline {
+            color: var(--module-dark);
+            font-weight: 800;
+            letter-spacing: 2px;
+        }
+
+        .hero h1 {
+            color: var(--module-dark);
+        }
+
+        .hero h2 {
+            color: var(--module-primary);
+        }
+
+        .hero-visual {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 18px;
+            margin-top: 25px;
+            flex-wrap: wrap;
+        }
+
+        .hero-icon {
+            width: 65px;
+            height: 65px;
+            display: grid;
+            place-items: center;
+            background: white;
+            border-radius: 18px;
+            font-size: 32px;
+            box-shadow: 0 5px 15px rgba(7, 91, 80, 0.1);
+        }
+
+        .info-section {
+            max-width: 1050px;
+            margin: 22px auto;
+            padding: 28px;
+            background: var(--module-card);
+            border-left: 6px solid var(--module-primary);
+            border-radius: 16px;
+            box-shadow: 0 5px 20px rgba(7, 91, 80, 0.06);
+        }
+
+        .info-section h2 {
+            color: var(--module-dark);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .section-icon {
+            display: inline-grid;
+            place-items: center;
+            flex-shrink: 0;
+            width: 43px;
+            height: 43px;
+            background: var(--module-soft);
+            border-radius: 12px;
+            font-size: 22px;
+        }
+
+        .tip-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .tip-card {
+            background: #ECF8F3;
+            border: 1px solid #D2EDE2;
+            padding: 20px;
+            border-radius: 14px;
+        }
+
+        .tip-card .tip-icon {
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        .tip-card h3 {
+            color: var(--module-dark);
+            margin-bottom: 8px;
+        }
+
+        .warning-panel {
+            background: #FFF5E8;
+            border-left: 5px solid #E59B36;
+            border-radius: 12px;
+            padding: 20px;
+            margin-top: 18px;
+        }
+
+        .warning-panel h3 {
+            color: #945C15;
+        }
+
+        .official-link {
+            color: var(--module-primary);
+            font-weight: 700;
+        }
+
+        #payment-options {
+            display: grid;
+            gap: 12px;
+            margin: 20px 0;
+        }
+
+        #payment-options label {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            padding: 15px;
+            background: #EFF9F4;
+            border: 1px solid #D5EDE1;
+            border-radius: 12px;
+            cursor: pointer;
+        }
+
+        #payment-options label:hover {
+            background: #DDF5EC;
+        }
+
+        #payment-options input {
+            margin-top: 4px;
+            accent-color: var(--module-primary);
+        }
+
+        #payment-result {
+            font-weight: 700;
+            margin-top: 15px;
+        }
+
+        .module-navigation {
+            max-width: 1050px;
+            margin: 35px auto;
+            padding: 25px;
+            background: var(--module-soft);
+            border-radius: 18px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .module-navigation a {
+            text-decoration: none;
+            font-weight: 700;
+        }
+
+        .previous-module {
+            color: var(--module-dark);
+            padding: 12px;
+        }
+
+        .next-module {
+            background: var(--module-primary);
+            color: white;
+            padding: 13px 22px;
+            border-radius: 10px;
+        }
+
+        @media (max-width: 600px) {
+            .hero {
+                margin: 15px;
+                padding: 35px 18px;
+            }
+
+            .info-section {
+                margin: 15px;
+                padding: 20px;
+            }
+
+            .module-navigation {
+                margin: 20px 15px;
+            }
+        }
+    </style>
 </head>
 
 <body>
@@ -27,7 +235,9 @@
 
     <main>
 
+        <!-- HERO -->
         <section class="hero">
+
             <p class="tagline">CYBER LEARNING HUB — MODULE 03</p>
 
             <h1>UPI and Online Payment Safety</h1>
@@ -38,10 +248,19 @@
                 Learn how to protect yourself while using
                 UPI and other digital payment services.
             </p>
+
+            <div class="hero-visual" aria-label="Digital payment safety illustrations">
+                <div class="hero-icon" aria-hidden="true">📱</div>
+                <div class="hero-icon" aria-hidden="true">🛡️</div>
+                <div class="hero-icon" aria-hidden="true">💳</div>
+            </div>
+
         </section>
 
+        <!-- SECTION 1 -->
         <section class="info-section">
-            <h2>1. What Is UPI?</h2>
+
+            <h2><span class="section-icon">📲</span> 1. What Is UPI?</h2>
 
             <p>
                 Unified Payments Interface (UPI) is a digital
@@ -54,10 +273,33 @@
                 It makes digital payments convenient, but users
                 must follow safe payment practices.
             </p>
+
+            <div class="tip-grid">
+                <div class="tip-card">
+                    <div class="tip-icon">⚡</div>
+                    <h3>Fast Payments</h3>
+                    <p>Transfer money digitally through supported apps.</p>
+                </div>
+
+                <div class="tip-card">
+                    <div class="tip-icon">📱</div>
+                    <h3>Mobile Access</h3>
+                    <p>Use supported payment applications on your device.</p>
+                </div>
+
+                <div class="tip-card">
+                    <div class="tip-icon">🔐</div>
+                    <h3>Secure Approval</h3>
+                    <p>Understand and verify transactions before approving.</p>
+                </div>
+            </div>
+
         </section>
 
+        <!-- SECTION 2 -->
         <section class="info-section">
-            <h2>2. What Is a UPI PIN?</h2>
+
+            <h2><span class="section-icon">🔒</span> 2. What Is a UPI PIN?</h2>
 
             <p>
                 A UPI PIN is a confidential authentication
@@ -70,38 +312,97 @@
                 <li>Enter your PIN only in your trusted payment app.</li>
                 <li>Do not approve unexpected payment requests.</li>
             </ul>
+
+            <div class="warning-panel">
+                <h3>🛑 Remember</h3>
+                <p>
+                    A genuine person or support representative
+                    should never ask you to disclose your UPI PIN.
+                </p>
+            </div>
+
         </section>
 
+        <!-- SECTION 3 -->
         <section class="info-section">
-            <h2>3. QR Code Payment Safety</h2>
+
+            <h2><span class="section-icon">▦</span> 3. QR Code Payment Safety</h2>
 
             <p>
                 QR codes can be used to initiate digital payments.
                 Always understand the transaction before approving it.
             </p>
 
+            <div class="tip-grid">
+                <div class="tip-card">
+                    <div class="tip-icon">👀</div>
+                    <h3>Verify Recipient</h3>
+                    <p>Check the recipient's name before making a payment.</p>
+                </div>
+
+                <div class="tip-card">
+                    <div class="tip-icon">⚠️</div>
+                    <h3>Be Careful</h3>
+                    <p>Be cautious of unexpected QR codes and payment instructions.</p>
+                </div>
+
+                <div class="tip-card">
+                    <div class="tip-icon">🔐</div>
+                    <h3>Protect Your PIN</h3>
+                    <p>Never enter your UPI PIN just to receive money.</p>
+                </div>
+            </div>
+
             <ul>
-                <li>Verify the recipient's name before paying.</li>
-                <li>Be cautious of unexpected QR codes.</li>
                 <li>Remember: scanning a QR code is not a requirement for receiving money.</li>
                 <li>Never enter your UPI PIN just to receive money.</li>
             </ul>
+
         </section>
 
+        <!-- SECTION 4 -->
         <section class="info-section">
-            <h2>4. Common Digital Payment Scams</h2>
+
+            <h2><span class="section-icon">🚨</span> 4. Common Digital Payment Scams</h2>
+
+            <div class="tip-grid">
+
+                <div class="tip-card">
+                    <div class="tip-icon">🧾</div>
+                    <h3>Fake Payment Proof</h3>
+                    <p>False screenshots pretending to show a completed payment.</p>
+                </div>
+
+                <div class="tip-card">
+                    <div class="tip-icon">🎁</div>
+                    <h3>Fake Refund Offers</h3>
+                    <p>Fraudulent messages pretending to offer refunds or prizes.</p>
+                </div>
+
+                <div class="tip-card">
+                    <div class="tip-icon">☎️</div>
+                    <h3>Impersonation</h3>
+                    <p>People pretending to be bank or customer support staff.</p>
+                </div>
+
+                <div class="tip-card">
+                    <div class="tip-icon">🔗</div>
+                    <h3>Suspicious Links</h3>
+                    <p>Messages containing untrusted payment links.</p>
+                </div>
+
+            </div>
 
             <ul>
-                <li>Fake payment confirmation screenshots.</li>
-                <li>Fraudulent requests pretending to offer refunds.</li>
-                <li>Impersonation of bank or customer support staff.</li>
                 <li>Unexpected collect requests.</li>
-                <li>Messages containing suspicious payment links.</li>
             </ul>
+
         </section>
 
+        <!-- SECTION 5 -->
         <section class="info-section">
-            <h2>5. Safe Digital Payment Practices</h2>
+
+            <h2><span class="section-icon">🛡️</span> 5. Safe Digital Payment Practices</h2>
 
             <ul>
                 <li>Use official and trusted payment applications.</li>
@@ -111,10 +412,13 @@
                 <li>Never share passwords, PINs or OTPs.</li>
                 <li>Report suspicious transactions to your bank promptly.</li>
             </ul>
+
         </section>
 
+        <!-- SECTION 6 -->
         <section class="info-section">
-            <h2>6. What If You Notice a Fraudulent Transaction?</h2>
+
+            <h2><span class="section-icon">🆘</span> 6. What If You Notice a Fraudulent Transaction?</h2>
 
             <p>
                 Contact your bank immediately using its official
@@ -125,21 +429,28 @@
 
             <p>
                 Official portal:
-                <a href="https://cybercrime.gov.in/" target="_blank" rel="noopener noreferrer">
+                <a class="official-link"
+                   href="https://cybercrime.gov.in/"
+                   target="_blank"
+                   rel="noopener noreferrer">
                     National Cyber Crime Reporting Portal
                 </a>
             </p>
 
-            <p>
-                Never share your OTP, UPI PIN or banking password
-                with someone claiming to help you recover money.
-            </p>
+            <div class="warning-panel">
+                <h3>⚠️ Protect Yourself</h3>
+                <p>
+                    Never share your OTP, UPI PIN or banking password
+                    with someone claiming to help you recover money.
+                </p>
+            </div>
+
         </section>
 
-        <!-- Interactive Quiz -->
+        <!-- QUIZ -->
         <section class="info-section">
 
-            <h2>7. Test Your Knowledge</h2>
+            <h2><span class="section-icon">🧠</span> 7. Test Your Knowledge</h2>
 
             <p>
                 Someone asks you to scan a QR code and enter
@@ -178,16 +489,28 @@
 
         </section>
 
+        <!-- NAVIGATION -->
         <section class="info-section">
+            <h2>🎉 Keep Learning!</h2>
 
-            <h2>Continue Your Learning Journey</h2>
+            <p>
+                You have explored UPI and online payment safety.
+                Next, learn how to protect your social media identity.
+            </p>
+        </section>
 
-            <a href="learn.html" class="btn primary-btn">
-                Back to Learning Hub
+        <section class="module-navigation">
+
+            <a href="passwords.html" class="previous-module">
+                ← Previous: Password Security
             </a>
 
-            <a href="passwords.html" class="btn secondary-btn">
-                Previous Lesson
+            <a href="social.html" class="next-module">
+                Next: Social Media Safety →
+            </a>
+
+            <a href="learn.html" class="previous-module">
+                Learning Hub
             </a>
 
         </section>

@@ -1,0 +1,68 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="shield" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0878e8"/>
+      <stop offset="100%" stop-color="#07536c"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#25e0d0"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+    </linearGradient>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="12" stdDeviation="12"
+        flood-color="#0756a5" flood-opacity=".25"/>
+    </filter>
+  </defs>
+
+  <!-- Background circle -->
+  <circle cx="200" cy="200" r="165" fill="#e9f7ff"/>
+  <circle cx="200" cy="200" r="140"
+    fill="none" stroke="#b5e9f1" stroke-width="2"
+    stroke-dasharray="8 10"/>
+
+  <!-- Network nodes -->
+  <g stroke="#16a6bd" stroke-width="3" fill="none">
+    <path d="M65 125 L115 155 L200 65 L285 155 L335 115"/>
+    <path d="M65 275 L115 245 L285 245 L335 275"/>
+  </g>
+  <g fill="#16a6bd">
+    <circle cx="65" cy="125" r="7"/>
+    <circle cx="335" cy="115" r="7"/>
+    <circle cx="65" cy="275" r="7"/>
+    <circle cx="335" cy="275" r="7"/>
+    <circle cx="200" cy="65" r="7"/>
+  </g>
+
+  <!-- Shield -->
+  <g filter="url(#shadow)">
+    <path d="M200 72 L305 112 V202
+      C305 268 260 315 200 345
+      C140 315 95 268 95 202
+      V112 Z"
+      fill="url(#shield)" stroke="#ffffff" stroke-width="7"/>
+
+    <path d="M200 95 L282 127 V201
+      C282 253 246 290 200 316
+      C154 290 118 253 118 201
+      V127 Z"
+      fill="none" stroke="url(#glow)" stroke-width="4"/>
+  </g>
+
+  <!-- Lock -->
+  <rect x="157" y="180" width="86" height="75"
+    rx="13" fill="#ffffff"/>
+
+  <path d="M174 181 V157
+    C174 122 226 122 226 157 V181"
+    fill="none" stroke="#ffffff" stroke-width="13"
+    stroke-linecap="round"/>
+
+  <circle cx="200" cy="211" r="11" fill="#0878e8"/>
+  <path d="M200 220 V237" stroke="#0878e8"
+    stroke-width="8" stroke-linecap="round"/>
+
+  <!-- Small decorative dots -->
+  <circle cx="125" cy="105" r="5" fill="#24c7ba"/>
+  <circle cx="275" cy="295" r="5" fill="#24c7ba"/>
+</svg>

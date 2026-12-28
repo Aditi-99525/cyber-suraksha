@@ -10,9 +10,232 @@
 
     <link rel="stylesheet" href="../css/style.css">
     <link rel="stylesheet" href="../css/responsive.css">
+
+    <style>
+        :root {
+            --device-gold: #E5A323;
+            --device-amber: #B87508;
+            --device-dark: #704400;
+            --device-cream: #FFF9EA;
+            --device-light: #FFF0C7;
+            --device-white: #FFFFFF;
+            --device-text: #44351F;
+        }
+
+        body {
+            background: linear-gradient(135deg, #FFFCF3, #FFF5D9);
+            color: var(--device-text);
+        }
+
+        .device-page .navbar {
+            background: rgba(255, 255, 255, 0.95);
+            border-bottom: 2px solid #F5E3B5;
+        }
+
+        .device-page .logo {
+            color: var(--device-dark);
+            font-weight: 800;
+        }
+
+        .device-page .nav-links a {
+            color: var(--device-dark);
+        }
+
+        .device-page .hero {
+            background: linear-gradient(135deg, #FFE8A3, #FFD16B, #FFF1CB);
+            border-radius: 0 0 35px 35px;
+            padding: 65px 20px;
+            text-align: center;
+        }
+
+        .device-page .tagline {
+            color: #805000;
+            font-weight: 800;
+            letter-spacing: 2px;
+        }
+
+        .device-page .hero h1 {
+            color: #674000;
+            font-size: clamp(2rem, 5vw, 3.2rem);
+        }
+
+        .device-page .hero h2 {
+            color: #9B6200;
+        }
+
+        .device-illustration {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 22px;
+            flex-wrap: wrap;
+            margin: 30px auto 10px;
+        }
+
+        .device-illustration span {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 90px;
+            height: 90px;
+            background: rgba(255,255,255,0.8);
+            border-radius: 25px;
+            font-size: 43px;
+            box-shadow: 0 8px 20px rgba(112,68,0,0.12);
+        }
+
+        .device-page .info-section {
+            max-width: 1000px;
+            margin: 25px auto;
+            padding: 30px;
+            background: rgba(255,255,255,0.92);
+            border: 1px solid #F2E0B8;
+            border-left: 6px solid var(--device-gold);
+            border-radius: 20px;
+            box-shadow: 0 8px 24px rgba(112,68,0,0.07);
+        }
+
+        .device-page .info-section h2 {
+            color: var(--device-dark);
+            margin-bottom: 16px;
+        }
+
+        .device-page .info-section h3 {
+            color: var(--device-amber);
+        }
+
+        .device-page .info-section li {
+            margin: 10px 0;
+            line-height: 1.7;
+        }
+
+        .device-icon {
+            font-size: 30px;
+            margin-right: 8px;
+        }
+
+        .device-tip {
+            background: var(--device-cream);
+            border: 1px solid #F1D58D;
+            border-radius: 14px;
+            padding: 17px;
+            margin-top: 18px;
+        }
+
+        .device-warning {
+            background: #FFF0D9;
+            border-left: 5px solid #D58B19;
+            border-radius: 12px;
+            padding: 18px;
+            margin-top: 18px;
+        }
+
+        .device-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 16px;
+            margin-top: 20px;
+        }
+
+        .device-card {
+            background: var(--device-cream);
+            border: 1px solid #F0DDAE;
+            border-radius: 16px;
+            padding: 20px;
+        }
+
+        .device-card .card-icon {
+            font-size: 34px;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .device-card h3 {
+            margin-bottom: 8px;
+        }
+
+        .device-page #device-options {
+            display: grid;
+            gap: 12px;
+            margin: 20px 0;
+        }
+
+        .device-page #device-options label {
+            display: block;
+            background: var(--device-cream);
+            border: 1px solid #EBD9B2;
+            border-radius: 12px;
+            padding: 15px;
+            cursor: pointer;
+            line-height: 1.6;
+            transition: 0.2s ease;
+        }
+
+        .device-page #device-options label:hover {
+            background: #FFF0C7;
+            border-color: var(--device-gold);
+        }
+
+        .device-page #device-options input {
+            margin-right: 10px;
+            accent-color: var(--device-amber);
+        }
+
+        .device-page .btn {
+            display: inline-block;
+            margin: 8px 8px 8px 0;
+            border-radius: 30px;
+            padding: 12px 22px;
+            text-decoration: none;
+            font-weight: 700;
+        }
+
+        .device-page .primary-btn {
+            background: var(--device-amber);
+            color: white;
+            border: none;
+        }
+
+        .device-page .secondary-btn {
+            background: var(--device-light);
+            color: var(--device-dark);
+            border: 1px solid var(--device-gold);
+        }
+
+        .device-page .btn:hover {
+            transform: translateY(-2px);
+            filter: brightness(0.97);
+        }
+
+        .device-page #device-result {
+            font-weight: 700;
+            margin-top: 15px;
+        }
+
+        .device-page footer {
+            background: #704400;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 45px;
+        }
+
+        @media (max-width: 600px) {
+            .device-page .info-section {
+                margin: 16px 12px;
+                padding: 21px;
+            }
+
+            .device-illustration span {
+                width: 72px;
+                height: 72px;
+                font-size: 34px;
+            }
+        }
+    </style>
 </head>
 
-<body>
+<body class="device-page">
 
     <header>
         <nav class="navbar">
@@ -21,27 +244,39 @@
             <ul class="nav-links">
                 <li><a href="../index.html">Home</a></li>
                 <li><a href="learn.html">Learning Hub</a></li>
+                <li><a href="games.html">Games Zone</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
 
+        <!-- HERO SECTION -->
         <section class="hero">
+
             <p class="tagline">CYBER LEARNING HUB — MODULE 05</p>
 
-            <h1>Mobile and Computer Security</h1>
+            <h1>🛡️ Device Security</h1>
 
-            <h2>Secure Your Digital Devices!</h2>
+            <h2>Keep Your Digital World Protected!</h2>
 
             <p class="description">
-                Learn how to protect your smartphone, computer,
-                applications and personal information.
+                Learn how to protect your smartphone, laptop,
+                computer, applications and personal information.
             </p>
+
+            <div class="device-illustration">
+                <span>📱</span>
+                <span>💻</span>
+                <span>🛡️</span>
+            </div>
+
         </section>
 
+        <!-- SECTION 1 -->
         <section class="info-section">
-            <h2>1. What Is Device Security?</h2>
+
+            <h2><span class="device-icon">🔐</span>1. What Is Device Security?</h2>
 
             <p>
                 Device security means protecting smartphones,
@@ -49,10 +284,35 @@
                 against unauthorised access, malicious software
                 and data theft.
             </p>
+
+            <div class="device-grid">
+
+                <div class="device-card">
+                    <span class="card-icon">📱</span>
+                    <h3>Smartphone Safety</h3>
+                    <p>Protect your mobile applications, files and personal information.</p>
+                </div>
+
+                <div class="device-card">
+                    <span class="card-icon">💻</span>
+                    <h3>Computer Safety</h3>
+                    <p>Keep your operating system, software and files secure.</p>
+                </div>
+
+                <div class="device-card">
+                    <span class="card-icon">🛡️</span>
+                    <h3>Data Protection</h3>
+                    <p>Prevent unauthorised access to important information.</p>
+                </div>
+
+            </div>
+
         </section>
 
+        <!-- SECTION 2 -->
         <section class="info-section">
-            <h2>2. Why Are Software Updates Important?</h2>
+
+            <h2><span class="device-icon">🔄</span>2. Why Are Software Updates Important?</h2>
 
             <p>
                 Software updates can fix security vulnerabilities,
@@ -65,61 +325,145 @@
                 <li>Update applications regularly.</li>
                 <li>Do not ignore important security updates.</li>
             </ul>
+
+            <div class="device-tip">
+                💡 <strong>Safety Tip:</strong>
+                Check for updates through your device's official
+                settings instead of downloading files from unknown websites.
+            </div>
+
         </section>
 
+        <!-- SECTION 3 -->
         <section class="info-section">
-            <h2>3. Application Security</h2>
+
+            <h2><span class="device-icon">📲</span>3. Application Security</h2>
+
+            <p>
+                Applications can access different parts of your device.
+                Review what permissions they request.
+            </p>
 
             <ul>
                 <li>Download apps from trusted official stores.</li>
                 <li>Check app permissions before granting access.</li>
                 <li>Remove applications you no longer use.</li>
-                <li>Avoid installing unknown or modified applications.</li>
+                <li>Avoid unknown or modified applications.</li>
                 <li>Review application permissions periodically.</li>
             </ul>
+
+            <div class="device-warning">
+                ⚠️ <strong>Think Before You Allow!</strong>
+                A simple calculator application usually does not
+                need access to your contacts or microphone.
+                Consider whether a permission is genuinely necessary.
+            </div>
+
         </section>
 
+        <!-- SECTION 4 -->
         <section class="info-section">
-            <h2>4. Screen Lock and Authentication</h2>
+
+            <h2><span class="device-icon">🔑</span>4. Screen Lock and Authentication</h2>
 
             <p>
                 A screen lock helps prevent unauthorised people
                 from accessing your device.
             </p>
 
+            <div class="device-grid">
+
+                <div class="device-card">
+                    <span class="card-icon">🔢</span>
+                    <h3>Strong PIN</h3>
+                    <p>Choose a PIN that is difficult for others to guess.</p>
+                </div>
+
+                <div class="device-card">
+                    <span class="card-icon">👆</span>
+                    <h3>Biometrics</h3>
+                    <p>Use fingerprint or face authentication where appropriate.</p>
+                </div>
+
+                <div class="device-card">
+                    <span class="card-icon">🔒</span>
+                    <h3>Auto Lock</h3>
+                    <p>Set your device to lock automatically when not in use.</p>
+                </div>
+
+            </div>
+
             <ul>
-                <li>Use a strong device PIN or password.</li>
-                <li>Enable biometric authentication where appropriate.</li>
-                <li>Set your device to lock automatically.</li>
                 <li>Never share your device unlock credentials.</li>
+                <li>Avoid predictable PINs such as 1234 or your birth date.</li>
+                <li>Keep your device locked when unattended.</li>
             </ul>
+
         </section>
 
+        <!-- SECTION 5 -->
         <section class="info-section">
-            <h2>5. Malware and Antivirus Awareness</h2>
+
+            <h2><span class="device-icon">🦠</span>5. Malware and Antivirus Awareness</h2>
 
             <p>
                 Malware is software designed to perform harmful
                 or unauthorised activities on a device.
             </p>
 
-            <p>Common types include:</p>
+            <h3>Common Types of Malware</h3>
 
-            <ul>
-                <li><strong>Virus:</strong> Malicious code that can attach to files or programs.</li>
-                <li><strong>Worm:</strong> Malware that can spread between systems.</li>
-                <li><strong>Trojan:</strong> Malware disguised as legitimate software.</li>
-                <li><strong>Ransomware:</strong> Malware that can lock or encrypt data and demand payment.</li>
-                <li><strong>Spyware:</strong> Software that secretly collects information.</li>
-            </ul>
+            <div class="device-grid">
 
-            <p>
-                Use trusted security software and keep it updated.
-            </p>
+                <div class="device-card">
+                    <span class="card-icon">🧬</span>
+                    <h3>Virus</h3>
+                    <p>Malicious code that can attach to files or programs.</p>
+                </div>
+
+                <div class="device-card">
+                    <span class="card-icon">🐛</span>
+                    <h3>Worm</h3>
+                    <p>Malware that can spread between systems.</p>
+                </div>
+
+                <div class="device-card">
+                    <span class="card-icon">🎭</span>
+                    <h3>Trojan</h3>
+                    <p>Malware disguised as legitimate software.</p>
+                </div>
+
+                <div class="device-card">
+                    <span class="card-icon">🔐</span>
+                    <h3>Ransomware</h3>
+                    <p>Malware that can lock or encrypt data and demand payment.</p>
+                </div>
+
+                <div class="device-card">
+                    <span class="card-icon">👁️</span>
+                    <h3>Spyware</h3>
+                    <p>Software that secretly collects information.</p>
+                </div>
+
+            </div>
+
+            <div class="device-tip">
+                🛡️ <strong>Protection:</strong>
+                Use trusted security software, keep it updated
+                and avoid opening unexpected attachments.
+            </div>
+
         </section>
 
+        <!-- SECTION 6 -->
         <section class="info-section">
-            <h2>6. Public Wi-Fi Safety</h2>
+
+            <h2><span class="device-icon">📶</span>6. Public Wi-Fi Safety</h2>
+
+            <p>
+                Public Wi-Fi is convenient, but unknown networks
+                may expose users to security and privacy risks.
+            </p>
 
             <ul>
                 <li>Be cautious when using unknown public Wi-Fi networks.</li>
@@ -128,10 +472,18 @@
                 <li>Turn off automatic connection to unknown networks.</li>
                 <li>Use secure websites and applications.</li>
             </ul>
+
+            <div class="device-warning">
+                ⚠️ Never assume that a Wi-Fi network is safe
+                just because its name looks familiar.
+            </div>
+
         </section>
 
+        <!-- SECTION 7 -->
         <section class="info-section">
-            <h2>7. Backup and Data Protection</h2>
+
+            <h2><span class="device-icon">☁️</span>7. Backup and Data Protection</h2>
 
             <p>
                 A backup is an additional copy of important data
@@ -139,18 +491,40 @@
                 original is lost or damaged.
             </p>
 
+            <div class="device-grid">
+
+                <div class="device-card">
+                    <span class="card-icon">💾</span>
+                    <h3>Local Backup</h3>
+                    <p>Keep an additional copy on a trusted external storage device.</p>
+                </div>
+
+                <div class="device-card">
+                    <span class="card-icon">☁️</span>
+                    <h3>Cloud Backup</h3>
+                    <p>Use trusted cloud services with strong account protection.</p>
+                </div>
+
+                <div class="device-card">
+                    <span class="card-icon">♻️</span>
+                    <h3>Restore Testing</h3>
+                    <p>Check periodically whether your backups can be restored.</p>
+                </div>
+
+            </div>
+
             <ul>
                 <li>Back up important files regularly.</li>
-                <li>Use trusted backup services.</li>
                 <li>Protect backup accounts with strong authentication.</li>
-                <li>Check that your backups can be restored.</li>
+                <li>Keep backup copies separate from your main device.</li>
             </ul>
+
         </section>
 
-        <!-- Interactive Quiz -->
+        <!-- SECTION 8: QUIZ -->
         <section class="info-section">
 
-            <h2>8. Test Your Knowledge</h2>
+            <h2><span class="device-icon">🧠</span>8. Test Your Knowledge</h2>
 
             <p>
                 You receive a notification that your phone
@@ -190,16 +564,26 @@
 
         </section>
 
+        <!-- NAVIGATION -->
         <section class="info-section">
 
-            <h2>Continue Your Learning Journey</h2>
+            <h2>🎯 Continue Your Learning Journey</h2>
 
-            <a href="learn.html" class="btn primary-btn">
-                Back to Learning Hub
-            </a>
+            <p>
+                One more module remains in your Learning Hub.
+                Keep learning and building safer digital habits!
+            </p>
 
             <a href="social.html" class="btn secondary-btn">
-                Previous Lesson
+                ← Previous: Social Media
+            </a>
+
+            <a href="privacy.html" class="btn primary-btn">
+                Next: Digital Privacy →
+            </a>
+
+            <a href="learn.html" class="btn secondary-btn">
+                🏠 Learning Hub
             </a>
 
         </section>
@@ -209,6 +593,7 @@
     <footer>
         <p>© 2026 Cyber Suraksha</p>
         <p>Independent educational initiative. Not a government agency.</p>
+        <p>Awareness. Protection. Empowerment.</p>
     </footer>
 
     <script src="../js/progress.js"></script>

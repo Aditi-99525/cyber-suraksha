@@ -10,6 +10,207 @@
 
     <link rel="stylesheet" href="../css/style.css">
     <link rel="stylesheet" href="../css/responsive.css">
+
+    <style>
+        :root {
+            --module-primary: #9254C8;
+            --module-dark: #542A7D;
+            --module-soft: #F0E3FF;
+            --module-accent: #E9B9F5;
+            --module-bg: #FBF7FF;
+        }
+
+        body {
+            background: var(--module-bg);
+        }
+
+        .navbar {
+            background: #FFFFFF;
+        }
+
+        .hero {
+            max-width: 1150px;
+            margin: 25px auto;
+            padding: 55px 25px;
+            border-radius: 24px;
+            text-align: center;
+            background: linear-gradient(135deg, #F0E3FF, #F9DDF3);
+        }
+
+        .hero .tagline {
+            color: var(--module-dark);
+            font-weight: 800;
+            letter-spacing: 2px;
+        }
+
+        .hero h1 {
+            color: var(--module-dark);
+        }
+
+        .hero h2 {
+            color: var(--module-primary);
+        }
+
+        .hero-visual {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 25px;
+            flex-wrap: wrap;
+        }
+
+        .hero-icon {
+            width: 65px;
+            height: 65px;
+            display: grid;
+            place-items: center;
+            background: #FFFFFF;
+            border-radius: 18px;
+            font-size: 31px;
+            box-shadow: 0 5px 15px rgba(84, 42, 125, 0.1);
+        }
+
+        .info-section {
+            max-width: 1050px;
+            margin: 22px auto;
+            padding: 28px;
+            background: #FFFFFF;
+            border-left: 6px solid var(--module-primary);
+            border-radius: 16px;
+            box-shadow: 0 5px 20px rgba(84, 42, 125, 0.06);
+        }
+
+        .info-section h2 {
+            color: var(--module-dark);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .section-icon {
+            display: inline-grid;
+            place-items: center;
+            flex-shrink: 0;
+            width: 43px;
+            height: 43px;
+            background: var(--module-soft);
+            border-radius: 12px;
+            font-size: 22px;
+        }
+
+        .tip-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .tip-card {
+            background: #F8F0FF;
+            border: 1px solid #E9D8F7;
+            padding: 20px;
+            border-radius: 14px;
+        }
+
+        .tip-icon {
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        .tip-card h3 {
+            color: var(--module-dark);
+            margin-bottom: 8px;
+        }
+
+        .warning-panel {
+            background: #FFF0F5;
+            border-left: 5px solid #D95C91;
+            border-radius: 12px;
+            padding: 20px;
+            margin-top: 18px;
+        }
+
+        .warning-panel h3 {
+            color: #A43D6B;
+        }
+
+        #social-options {
+            display: grid;
+            gap: 12px;
+            margin: 20px 0;
+        }
+
+        #social-options label {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            padding: 15px;
+            background: #F8F0FF;
+            border: 1px solid #E9D8F7;
+            border-radius: 12px;
+            cursor: pointer;
+        }
+
+        #social-options label:hover {
+            background: #EEDFFF;
+        }
+
+        #social-options input {
+            margin-top: 4px;
+            accent-color: var(--module-primary);
+        }
+
+        #social-result {
+            font-weight: 700;
+            margin-top: 15px;
+        }
+
+        .module-navigation {
+            max-width: 1050px;
+            margin: 35px auto;
+            padding: 25px;
+            background: var(--module-soft);
+            border-radius: 18px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .module-navigation a {
+            text-decoration: none;
+            font-weight: 700;
+        }
+
+        .previous-module {
+            color: var(--module-dark);
+            padding: 12px;
+        }
+
+        .next-module {
+            background: var(--module-primary);
+            color: white;
+            padding: 13px 22px;
+            border-radius: 10px;
+        }
+
+        @media (max-width: 600px) {
+            .hero {
+                margin: 15px;
+                padding: 35px 18px;
+            }
+
+            .info-section {
+                margin: 15px;
+                padding: 20px;
+            }
+
+            .module-navigation {
+                margin: 20px 15px;
+            }
+        }
+    </style>
 </head>
 
 <body>
@@ -27,7 +228,9 @@
 
     <main>
 
+        <!-- HERO -->
         <section class="hero">
+
             <p class="tagline">CYBER LEARNING HUB — MODULE 04</p>
 
             <h1>Social Media Safety</h1>
@@ -38,10 +241,20 @@
                 Learn how to protect your identity, privacy
                 and personal information on social media.
             </p>
+
+            <div class="hero-visual" aria-label="Social media safety illustrations">
+                <div class="hero-icon" aria-hidden="true">📱</div>
+                <div class="hero-icon" aria-hidden="true">💬</div>
+                <div class="hero-icon" aria-hidden="true">🛡️</div>
+                <div class="hero-icon" aria-hidden="true">🔒</div>
+            </div>
+
         </section>
 
+        <!-- SECTION 1 -->
         <section class="info-section">
-            <h2>1. What Is Social Media Safety?</h2>
+
+            <h2><span class="section-icon">🌐</span> 1. What Is Social Media Safety?</h2>
 
             <p>
                 Social media safety means using online platforms
@@ -54,10 +267,35 @@
                 forwarded or viewed by people beyond your
                 intended audience.
             </p>
+
+            <div class="tip-grid">
+
+                <div class="tip-card">
+                    <div class="tip-icon">👤</div>
+                    <h3>Protect Identity</h3>
+                    <p>Be careful about the personal details you publish.</p>
+                </div>
+
+                <div class="tip-card">
+                    <div class="tip-icon">🔐</div>
+                    <h3>Protect Privacy</h3>
+                    <p>Understand who can see your online information.</p>
+                </div>
+
+                <div class="tip-card">
+                    <div class="tip-icon">⭐</div>
+                    <h3>Digital Reputation</h3>
+                    <p>Think about the lasting impact of online posts.</p>
+                </div>
+
+            </div>
+
         </section>
 
+        <!-- SECTION 2 -->
         <section class="info-section">
-            <h2>2. Protect Your Personal Information</h2>
+
+            <h2><span class="section-icon">🪪</span> 2. Protect Your Personal Information</h2>
 
             <ul>
                 <li>Avoid sharing your home address publicly.</li>
@@ -66,27 +304,52 @@
                 <li>Never publish passwords, OTPs or account details.</li>
                 <li>Review the information visible on your profile.</li>
             </ul>
+
         </section>
 
+        <!-- SECTION 3 -->
         <section class="info-section">
-            <h2>3. Recognise Fake Profiles</h2>
+
+            <h2><span class="section-icon">🕵️</span> 3. Recognise Fake Profiles</h2>
 
             <p>
                 Fake profiles may be created to impersonate
                 people, mislead users or obtain personal information.
             </p>
 
+            <div class="tip-grid">
+
+                <div class="tip-card">
+                    <div class="tip-icon">🔍</div>
+                    <h3>Verify Identity</h3>
+                    <p>Check whether the account is authentic.</p>
+                </div>
+
+                <div class="tip-card">
+                    <div class="tip-icon">🤝</div>
+                    <h3>Unexpected Requests</h3>
+                    <p>Be cautious of unfamiliar friend requests.</p>
+                </div>
+
+                <div class="tip-card">
+                    <div class="tip-icon">💬</div>
+                    <h3>Verify Messages</h3>
+                    <p>Confirm unusual requests through another trusted channel.</p>
+                </div>
+
+            </div>
+
             <ul>
-                <li>Check whether the account is authentic.</li>
-                <li>Be cautious of unexpected friend requests.</li>
-                <li>Verify unusual requests through another trusted channel.</li>
                 <li>Do not send money to unverified online contacts.</li>
                 <li>Report accounts pretending to be someone else.</li>
             </ul>
+
         </section>
 
+        <!-- SECTION 4 -->
         <section class="info-section">
-            <h2>4. Understand Your Privacy Settings</h2>
+
+            <h2><span class="section-icon">⚙️</span> 4. Understand Your Privacy Settings</h2>
 
             <ul>
                 <li>Review who can see your posts.</li>
@@ -95,10 +358,13 @@
                 <li>Enable account security features where available.</li>
                 <li>Review connected apps and website permissions.</li>
             </ul>
+
         </section>
 
+        <!-- SECTION 5 -->
         <section class="info-section">
-            <h2>5. Cyberbullying and Online Harassment</h2>
+
+            <h2><span class="section-icon">💜</span> 5. Cyberbullying and Online Harassment</h2>
 
             <p>
                 Cyberbullying involves using digital platforms
@@ -113,25 +379,61 @@
                 <li>Speak with a trusted adult or appropriate support person.</li>
                 <li>Respect other people's privacy and boundaries.</li>
             </ul>
+
+            <div class="warning-panel">
+                <h3>💗 Be Kind Online</h3>
+                <p>
+                    Treat others respectfully. Never share someone else's
+                    private information, images or conversations without permission.
+                </p>
+            </div>
+
         </section>
 
+        <!-- SECTION 6 -->
         <section class="info-section">
-            <h2>6. Safe Social Media Habits</h2>
 
-            <ul>
-                <li>Use strong, unique passwords.</li>
-                <li>Enable multi-factor authentication.</li>
-                <li>Avoid clicking suspicious messages and links.</li>
-                <li>Keep apps updated.</li>
-                <li>Think before posting or forwarding information.</li>
-                <li>Log out of accounts on shared devices.</li>
-            </ul>
+            <h2><span class="section-icon">✨</span> 6. Safe Social Media Habits</h2>
+
+            <div class="tip-grid">
+
+                <div class="tip-card">
+                    <div class="tip-icon">🔑</div>
+                    <h3>Strong Passwords</h3>
+                    <p>Use strong, unique passwords.</p>
+                </div>
+
+                <div class="tip-card">
+                    <div class="tip-icon">🛡️</div>
+                    <h3>MFA Protection</h3>
+                    <p>Enable multi-factor authentication.</p>
+                </div>
+
+                <div class="tip-card">
+                    <div class="tip-icon">🔗</div>
+                    <h3>Check Links</h3>
+                    <p>Avoid clicking suspicious messages and links.</p>
+                </div>
+
+                <div class="tip-card">
+                    <div class="tip-icon">🔄</div>
+                    <h3>Update Apps</h3>
+                    <p>Keep your applications updated.</p>
+                </div>
+
+            </div>
+
+            <p>
+                Think before posting or forwarding information,
+                and log out of accounts on shared devices.
+            </p>
+
         </section>
 
-        <!-- Interactive Quiz -->
+        <!-- QUIZ -->
         <section class="info-section">
 
-            <h2>7. Test Your Knowledge</h2>
+            <h2><span class="section-icon">🧠</span> 7. Test Your Knowledge</h2>
 
             <p>
                 An unknown social media account claims to be
@@ -171,16 +473,30 @@
 
         </section>
 
+        <!-- NAVIGATION -->
         <section class="info-section">
 
-            <h2>Continue Your Learning Journey</h2>
+            <h2>🎉 Keep Learning!</h2>
 
-            <a href="learn.html" class="btn primary-btn">
-                Back to Learning Hub
+            <p>
+                You've explored social media safety.
+                Next, learn how to protect your devices.
+            </p>
+
+        </section>
+
+        <section class="module-navigation">
+
+            <a href="payments.html" class="previous-module">
+                ← Previous: UPI Payment Safety
             </a>
 
-            <a href="payments.html" class="btn secondary-btn">
-                Previous Lesson
+            <a href="devices.html" class="next-module">
+                Next: Device Security →
+            </a>
+
+            <a href="learn.html" class="previous-module">
+                Learning Hub
             </a>
 
         </section>

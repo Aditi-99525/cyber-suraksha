@@ -1,0 +1,211 @@
+
+/* =========================================
+   CYBER SURAKSHA — LAVENDER GAMES ZONE
+   Gen Z + Gen Alpha Edition
+========================================= */
+
+:root {
+    --game-lavender: #C8A2FF;
+    --game-purple: #8052E8;
+    --game-deep: #5426A8;
+    --game-pink: #FFB5D8;
+    --game-blue: #A8D8FF;
+    --game-yellow: #FFE69A;
+    --game-bg: #F8F2FF;
+    --game-text: #30204D;
+}
+
+/* Page background */
+
+body {
+    background:
+        radial-gradient(circle at 10% 10%, #F2DFFF, transparent 30%),
+        radial-gradient(circle at 90% 30%, #FFE2F0, transparent 28%),
+        var(--game-bg);
+    color: var(--game-text);
+}
+
+/* Navigation */
+
+.navbar {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 18px 7%;
+    border-bottom: 1px solid #E8D8FF;
+}
+
+.navbar .logo {
+    color: var(--game-deep);
+    font-weight: 800;
+}
+
+.nav-links a {
+    color: var(--game-text);
+    font-weight: 700;
+    transition: 0.25s ease;
+}
+
+.nav-links a:hover {
+    color: var(--game-purple);
+}
+
+/* Hero section */
+
+.games-hero {
+    margin: 30px auto;
+    padding: 65px 20px;
+    max-width: 1200px;
+    text-align: center;
+    border-radius: 30px;
+    background: linear-gradient(
+        120deg,
+        #B98BFF,
+        #E5B5FF,
+        #FFBBDD
+    );
+    color: #35145F;
+    box-shadow: 0 15px 35px rgba(128, 82, 232, 0.18);
+}
+
+.games-hero h1 {
+    font-size: clamp(32px, 5vw, 54px);
+    font-weight: 900;
+    margin-bottom: 15px;
+}
+
+.games-hero p {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+/* Main content */
+
+.games-container {
+    width: min(1150px, 92%);
+    margin: 45px auto;
+}
+
+/* Age group sections */
+
+.age-group {
+    margin: 35px 0;
+    padding: 28px;
+    border-radius: 26px;
+    background: rgba(255, 255, 255, 0.82);
+    border: 1px solid #E8D9FF;
+    box-shadow: 0 10px 28px rgba(84, 38, 168, 0.07);
+}
+
+.age-group h2 {
+    color: var(--game-deep);
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+.age-group > p {
+    color: #705D8C;
+    margin-bottom: 24px;
+}
+
+/* Game cards */
+
+.games-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.game-card {
+    padding: 25px;
+    min-height: 220px;
+    border-radius: 22px;
+    background: linear-gradient(145deg, #FFFFFF, #F3E9FF);
+    border: 1px solid #E2D0FF;
+    box-shadow: 0 7px 18px rgba(84, 38, 168, 0.08);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.game-card:nth-child(2) {
+    background: linear-gradient(145deg, #FFFFFF, #FFEAF4);
+}
+
+.game-card:nth-child(3) {
+    background: linear-gradient(145deg, #FFFFFF, #E7F4FF);
+}
+
+.game-card:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 15px 28px rgba(128, 82, 232, 0.18);
+}
+
+.game-icon {
+    font-size: 42px;
+    margin-bottom: 14px;
+}
+
+.game-card h3 {
+    color: #5426A8;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.game-card p {
+    color: #665579;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+.game-card span {
+    display: inline-block;
+    padding: 7px 14px;
+    border-radius: 30px;
+    background: #E6D7FF;
+    color: #5426A8;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+/* Footer */
+
+footer {
+    margin-top: 55px;
+    padding: 25px;
+    text-align: center;
+    background: #3D2368;
+    color: white;
+}
+
+/* Responsive layout */
+
+@media (max-width: 850px) {
+    .games-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 560px) {
+    .games-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .games-hero {
+        margin: 18px;
+        padding: 45px 18px;
+    }
+
+    .age-group {
+        padding: 20px;
+    }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    .game-card,
+    .nav-links a {
+        transition: none;
+    }
+
+    .game-card:hover {
+        transform: none;
+    }
+}

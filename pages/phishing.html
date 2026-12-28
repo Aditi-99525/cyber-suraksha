@@ -10,6 +10,139 @@
 
     <link rel="stylesheet" href="../css/style.css">
     <link rel="stylesheet" href="../css/responsive.css">
+
+    <style>
+        :root {
+            --module-primary: #D94B4B;
+            --module-dark: #963434;
+            --module-soft: #FCE8E4;
+            --module-accent: #FFB69F;
+            --module-bg: #FFF8F5;
+            --module-card: #FFFFFF;
+        }
+
+        body {
+            background: var(--module-bg);
+        }
+
+        .navbar {
+            background: white;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #FCE8E4, #FFE0D4);
+            border-radius: 24px;
+            padding: 55px 25px;
+            margin: 25px auto;
+            max-width: 1150px;
+            text-align: center;
+        }
+
+        .hero .tagline {
+            color: var(--module-dark);
+            font-weight: 800;
+            letter-spacing: 2px;
+        }
+
+        .hero h1 {
+            color: var(--module-dark);
+        }
+
+        .hero h2 {
+            color: var(--module-primary);
+        }
+
+        .info-section {
+            background: var(--module-card);
+            border-left: 6px solid var(--module-primary);
+            border-radius: 16px;
+            padding: 28px;
+            margin: 22px auto;
+            max-width: 1050px;
+            box-shadow: 0 5px 20px rgba(120, 50, 50, 0.07);
+        }
+
+        .info-section h2 {
+            color: var(--module-dark);
+        }
+
+        #lesson-options {
+            display: grid;
+            gap: 12px;
+            margin: 20px 0;
+        }
+
+        #lesson-options label {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            padding: 15px;
+            background: #FFF3EF;
+            border: 1px solid #F3D1C8;
+            border-radius: 12px;
+            cursor: pointer;
+        }
+
+        #lesson-options label:hover {
+            background: #FCE5DE;
+        }
+
+        #lesson-options input {
+            margin-top: 4px;
+            accent-color: var(--module-primary);
+        }
+
+        .module-navigation {
+            max-width: 1050px;
+            margin: 35px auto;
+            padding: 25px;
+            background: #FCE8E4;
+            border-radius: 18px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .module-navigation a {
+            text-decoration: none;
+            font-weight: 700;
+        }
+
+        .module-navigation .next-module {
+            background: var(--module-primary);
+            color: white;
+            padding: 13px 22px;
+            border-radius: 10px;
+        }
+
+        .module-navigation .previous-module {
+            color: var(--module-dark);
+            padding: 12px;
+        }
+
+        #lesson-result {
+            font-weight: 700;
+            margin-top: 15px;
+        }
+
+        @media (max-width: 600px) {
+            .hero {
+                padding: 35px 18px;
+                margin: 15px;
+            }
+
+            .info-section {
+                margin: 15px;
+                padding: 20px;
+            }
+
+            .module-navigation {
+                margin: 20px 15px;
+            }
+        }
+    </style>
 </head>
 
 <body>
@@ -29,9 +162,7 @@
 
         <section class="hero">
             <p class="tagline">CYBER LEARNING HUB — MODULE 01</p>
-
             <h1>Phishing and Email Safety</h1>
-
             <h2>Think Before You Click!</h2>
 
             <p class="description">
@@ -122,20 +253,26 @@
             </button>
 
             <p id="lesson-result" aria-live="polite"></p>
-
         </section>
 
         <section class="info-section">
-            <h2>Lesson Completed?</h2>
-
+            <h2>Well Done! Keep Learning.</h2>
             <p>
-                Continue learning about password security
-                in the next module.
+                You have explored the basics of phishing awareness.
+                Continue to the next module to learn about password security.
             </p>
+        </section>
 
-            <a href="learn.html" class="btn primary-btn">
-                Back to Learning Hub
+        <section class="module-navigation">
+
+            <a href="learn.html" class="previous-module">
+                ← Back to Learning Hub
             </a>
+
+            <a href="passwords.html" class="next-module">
+                Next Module: Password Security →
+            </a>
+
         </section>
 
     </main>
@@ -149,4 +286,3 @@
 
 </body>
 </html>
-

@@ -1,44 +1,125 @@
 
-// CYBER SURAKSHA - LEARNING PROGRESS TRACKER
+/* =========================================
+   CYBER SURAKSHA - LEARNING DASHBOARD
+========================================= */
 
 const totalLessons = 6;
 
-// Read completed lessons from browser storage
-let completedLessons = JSON.parse(
-    localStorage.getItem("completedLessons") || "[]"
-);
+const lessonNames = [
+    "phishing",
+    "passwords",
+    "payments",
+    "social",
+    "devices",
+    "privacy"
+];
 
-// Update the progress display
+// Load saved lessons safely
+let completedLessons = [];
+
+try {
+    completedLessons = JSON.parse(
+        localStorage.getItem("completedLessons") || "[]"
+    );
+
+    if (!Array.isArray(completedLessons)) {
+        completedLessons = [];
+    }
+} catch (error) {
+    completedLessons = [];
+}
+
+// Count completed lessons
+function getCompletedCount() {
+    return lessonNames.filter(
+        lesson => completedLessons.includes(lesson)
+    ).length;
+}
+
+// Update dashboard
 function updateProgress() {
 
-    const completedCount = completedLessons.length;
+    const completedCount = getCompletedCount();
 
-    const percentage = (completedCount / totalLessons) * 100;
+    const remainingCount = totalLessons - completedCount;
 
-    document.getElementById("completed-count").textContent =
-        completedCount;
+    const percentage = Math.round(
+        (completedCount / totalLessons) * 100
+    );
 
-    document.getElementById("learning-progress-bar").style.width =
-        percentage + "%";
+    // Completed lesson count
+    const countElement = document.getElementById("completed-count");
 
+    if (countElement) {
+        countElement.textContent = completedCount;
+    }
+
+    // Progress bar
+    const progressBar = document.getElementById(
+        "learning-progress-bar"
+    );
+
+    if (progressBar) {
+        progressBar.style.width = percentage + "%";
+    }
+
+    // Progress message
     const message = document.getElementById(
         "learning-progress-message"
     );
 
-    if (completedCount === 0) {
-        message.textContent = "Start your first cybersecurity lesson!";
-    } else if (completedCount === totalLessons) {
-        message.textContent = "Excellent! You completed all six lessons!";
-    } else {
-        message.textContent =
-            "Great progress! Keep learning. " +
-            (totalLessons - completedCount) +
-            " lessons remaining.";
+    if (message) {
+
+        if (completedCount === 0) {
+            message.textContent =
+                "Start your first cybersecurity lesson!";
+
+        } else if (completedCount === totalLessons) {
+            message.textContent =
+                "Excellent! You completed all six lessons!";
+
+        } else {
+            message.textContent =
+                "Great progress! " +
+                remainingCount +
+                " lessons remaining. Keep learning!";
+        }
+    }
+
+    // Dashboard statistics
+    const totalElement = document.getElementById(
+        "total-lessons"
+    );
+
+    const remainingElement = document.getElementById(
+        "remaining-lessons"
+    );
+
+    const percentageElement = document.getElementById(
+        "completion-percentage"
+    );
+
+    if (totalElement) {
+        totalElement.textContent = totalLessons;
+    }
+
+    if (remainingElement) {
+        remainingElement.textContent = remainingCount;
+    }
+
+    if (percentageElement) {
+        percentageElement.textContent = percentage + "%";
     }
 }
 
-// Mark a lesson as completed
+// Complete a lesson
 function completeLesson(lessonName) {
+
+    // Only accept valid lesson names
+    if (!lessonNames.includes(lessonName)) {
+        console.warn("Unknown lesson:", lessonName);
+        return;
+    }
 
     if (!completedLessons.includes(lessonName)) {
 
